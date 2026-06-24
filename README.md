@@ -22,7 +22,7 @@ Focused on software development, scalable systems, networking concepts, and engi
 
 ### Languages
 
-`Python` `C++` `Kotlin` `JavaScript` `SQL`
+`Python` `C++` `Golang` `Kotlin` `JavaScript` `SQL`
 
 ### Development & Systems
 
@@ -35,7 +35,7 @@ Focused on software development, scalable systems, networking concepts, and engi
 ### Tools & Platforms
 
 `Git` `GitHub`
-`Android Studio`
+`Linux`
 `VS Code`
 `Jupyter Notebook`
 
